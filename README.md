@@ -72,4 +72,4 @@ Reihe **Scripting & Automatisierung** mit vier Bänden: Bash für Admins, PowerS
 
 Reihe **IT-BERUFE** mit sechs Büchern für die Ausbildung zum Fachinformatiker (AP1-Prüfungstraining, IT-Hardware, Kundenkommunikation, Programmierlogik, Projektmanagement, Kaufmännische Grundlagen). Sie steht an erster Stelle und ist nicht als neu markiert.
 
-Reihe **Windows Server Administration** mit 14 Bänden, von der Installation über Active Directory, Netzwerkdienste, Zertifikate und Virtualisierung bis zu Monitoring und Backup. Dazu kommt das PowerShell-Begleitbuch 1 zu Band 1.
+Reihe **Windows Server Administration** mit 14 Bänden, von der Installation über Active Directory, Netzwerkdienste, Zertifikate und Virtualisierung bis zu Monitoring und Backup. Dazu kommen die PowerShell-Begleitbücher 1 und 2 zu Band 1 und 2.
