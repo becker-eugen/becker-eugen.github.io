@@ -15,6 +15,7 @@ Website für die Fachbücher von Eugen Becker, gehostet auf GitHub Pages.
 - Windows Security
 - Server & Cloud
 - Scripting & Automatisierung
+- Windows Server Administration
 
 Die genaue Anzahl der Bücher pro Reihe steht live auf der Seite und berechnet sich automatisch aus `script.js`.
 
@@ -70,3 +71,5 @@ Neue Reihe: **Server & Cloud** – gestartet mit Band 1 „Docker und Container�
 Reihe **Scripting & Automatisierung** mit vier Bänden: Bash für Admins, PowerShell für Admins, Python für IT-Praktiker, Git und Versionsverwaltung.
 
 Reihe **IT-BERUFE** mit sechs Büchern für die Ausbildung zum Fachinformatiker (AP1-Prüfungstraining, IT-Hardware, Kundenkommunikation, Programmierlogik, Projektmanagement, Kaufmännische Grundlagen). Sie steht an erster Stelle und ist nicht als neu markiert.
+
+Reihe **Windows Server Administration** mit 14 Bänden, von der Installation über Active Directory, Netzwerkdienste, Zertifikate und Virtualisierung bis zu Monitoring und Backup.
