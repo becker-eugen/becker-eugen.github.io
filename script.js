@@ -274,7 +274,10 @@ const books = [
     file: "books/Windows_Server_Administration/Windows_Server_Administration_Band_13.pdf", cover: "covers/wsa-band13.jpg" },
   { id: "wsa-14", title: "Monitoring, Backup und Enterprise Administration", category: "windows-server", band: "Band 14", pages: 450, kb: 1645,
     desc: "Server überwachen, sichern, wiederherstellen und zentral verwalten.",
-    file: "books/Windows_Server_Administration/Windows_Server_Administration_Band_14.pdf", cover: "covers/wsa-band14.jpg" }
+    file: "books/Windows_Server_Administration/Windows_Server_Administration_Band_14.pdf", cover: "covers/wsa-band14.jpg" },
+  { id: "wsa-b1", title: "PowerShell-Begleitbuch 1: Grundlagen und Installation", category: "windows-server", band: "Begleitbuch 1", pages: 58, kb: 173,
+    desc: "Befehlsreferenz zu Band 1: PowerShell-Befehle für Windows Server 2022 und 2025 mit Wirkung, Risiken und Kontrolle.",
+    file: "books/Windows_Server_Administration/PowerShell_Begleitbuch_1.pdf", cover: "covers/wsa-begleit1.jpg" }
 ];
 
 /* ---------- Hilfsfunktionen ---------- */
