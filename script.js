@@ -26,7 +26,7 @@ const books = [
   { id: "itb-1", title: "AP1-Prüfungstraining", category: "it-berufe", band: "Prüfungstraining", pages: 371, kb: 842,
     desc: "Einrichten eines IT-gestützten Arbeitsplatzes: Praxiswissen, Handlungssituationen, 120 Übungsaufgaben und acht Übungsprüfungen mit Musterlösungen für Fachinformatiker für Systemintegration.",
     file: "books/IT_Berufe/AP1_Pruefungstraining_IT_Arbeitsplatz.pdf", cover: "covers/it-berufe-ap1.jpg" },
-  { id: "itb-2", title: "IT-Hardware und Arbeitsplatzsysteme", category: "it-berufe", band: "Fachbuch", pages: 318, kb: 765,
+  { id: "itb-2", title: "IT-Hardware und Arbeitsplatzsysteme", category: "it-berufe", band: "Lehrbuch", pages: 318, kb: 765,
     desc: "Computertechnik verstehen, IT-Arbeitsplätze planen, konfigurieren und professionell einrichten.",
     file: "books/IT_Berufe/IT_Hardware_Arbeitsplatzsysteme.pdf", cover: "covers/it-berufe-hardware.jpg" },
   { id: "itb-3", title: "Kundenkommunikation, Service und Arbeitsorganisation", category: "it-berufe", band: "Lehrbuch", pages: 265, kb: 637,
