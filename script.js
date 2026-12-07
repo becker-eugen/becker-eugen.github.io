@@ -275,10 +275,11 @@ const books = [
   { id: "wsa-14", title: "Monitoring, Backup und Enterprise Administration", category: "windows-server", band: "Band 14", pages: 450, kb: 1645,
     desc: "Server überwachen, sichern, wiederherstellen und zentral verwalten.",
     file: "books/Windows_Server_Administration/Windows_Server_Administration_Band_14.pdf", cover: "covers/wsa-band14.jpg" },
-  { id: "wsa-b1", title: "PowerShell-Begleitbuch 1: Grundlagen und Installation", category: "windows-server", band: "Begleitbuch 1", pages: 60, kb: 176,
+  { id: "wsa-b1", title: "PowerShell-Begleitbuch 1: Grundlagen und Installation", category: "windows-server", band: "Begleitbuch 1", pages: 60, kb: 240,
     desc: "Befehlsreferenz zu Band 1: PowerShell-Befehle für Windows Server 2022 und 2025 mit Wirkung, Risiken und Kontrolle.",
     file: "books/Windows_Server_Administration/PowerShell_Begleitbuch_1.pdf", cover: "covers/wsa-begleit1.jpg" },
-  { id: "wsa-b2", title: "PowerShell-Begleitbuch 2: Active Directory Domain Services", category: "windows-server", band: "Begleitbuch 2", pages: 57, kb: 172, desc: "Befehlsreferenz zu Band 2: AD-Modul, Heraufstufung, Benutzer, Gruppen, Kennwortrichtlinien, Replikation und Betrieb mit Wirkung und Risiko je Befehl.", file: "books/Windows_Server_Administration/PowerShell_Begleitbuch_2.pdf", cover: "covers/wsa-begleit2.jpg" },
+  { id: "wsa-b2", title: "PowerShell-Begleitbuch 2: Active Directory Domain Services", category: "windows-server", band: "Begleitbuch 2", pages: 57, kb: 236, desc: "Befehlsreferenz zu Band 2: AD-Modul, Heraufstufung, Benutzer, Gruppen, Kennwortrichtlinien, Replikation und Betrieb mit Wirkung und Risiko je Befehl.", file: "books/Windows_Server_Administration/PowerShell_Begleitbuch_2.pdf", cover: "covers/wsa-begleit2.jpg" },
+  { id: "wsa-b3", title: "PowerShell-Begleitbuch 3: DNS, DHCP und Netzwerkdienste", category: "windows-server", band: "Begleitbuch 3", pages: 57, kb: 232, desc: "Befehlsreferenz zu Band 3: Netzwerkdiagnose, DNS-Server, Zonen und Einträge, DHCP-Bereiche, Failover und Sicherung mit Wirkung und Risiko je Befehl.", file: "books/Windows_Server_Administration/PowerShell_Begleitbuch_3.pdf", cover: "covers/wsa-begleit3.jpg" },
 ];
 
 /* ---------- Hilfsfunktionen ---------- */
