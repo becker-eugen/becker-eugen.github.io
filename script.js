@@ -50,6 +50,9 @@ const books = [
   { id: "itb-9", title: "SQL: Befehle und Referenz", category: "it-berufe", band: "Begleitbuch", pages: 206, kb: 951,
     desc: "Begleitbuch zum SQL-Lehrbuch: 168 Befehle mit Syntax, Parametern, ausgeführtem Beispiel, Hinweisen und Dialektangaben für MySQL, PostgreSQL, SQL Server und SQLite, dazu Übersichten, Glossar und Prüfübersicht.",
     file: "books/IT_Berufe/SQL_Befehle_und_Referenz.pdf", cover: "covers/it-berufe-sql-referenz.jpg" },
+  { id: "itb-10", title: "SQL: Praxisbuch", category: "it-berufe", band: "Übungsbuch", pages: 60, kb: 323,
+    desc: "31 Aufgaben auf der NOVA-Datenbank mit Tipp, ausgeführter Lösung, Erklärung und Varianten, dazu das vollständige Skript der Praxisdatenbank zum Kopieren.",
+    file: "books/IT_Berufe/SQL_Praxisbuch.pdf", cover: "covers/it-berufe-sql-praxisbuch.jpg" },
 
   // KI Praxis
   { id: "ki-p1", title: "KI im produktiven Alltag", category: "ki-praxis", band: "Band 1", pages: 50, kb: 87,
