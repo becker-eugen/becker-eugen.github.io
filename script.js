@@ -41,6 +41,9 @@ const books = [
   { id: "itb-6", title: "Kaufmännische Grundlagen und IT-Rechnen", category: "it-berufe", band: "Lehrbuch", pages: 245, kb: 623,
     desc: "Wirtschaftlich denken, Angebote kalkulieren, Kosten berechnen und IT-Entscheidungen fundiert treffen.",
     file: "books/IT_Berufe/Kaufmaennische_Grundlagen_IT_Rechnen.pdf", cover: "covers/it-berufe-kaufmann.jpg" },
+  { id: "itb-7", title: "Wirtschafts- und Sozialkunde", category: "it-berufe", band: "Lehrbuch", pages: 370, kb: 1041,
+    desc: "Wirtschaft, Recht, Arbeitswelt und gesellschaftliche Zusammenhänge von Grund auf verstehen.",
+    file: "books/IT_Berufe/Wirtschafts_und_Sozialkunde.pdf", cover: "covers/it-berufe-wiso.jpg" },
 
   // KI Praxis
   { id: "ki-p1", title: "KI im produktiven Alltag", category: "ki-praxis", band: "Band 1", pages: 50, kb: 87,
