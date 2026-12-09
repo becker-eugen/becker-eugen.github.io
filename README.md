@@ -70,6 +70,6 @@ Neue Reihe: **Server & Cloud** – gestartet mit Band 1 „Docker und Container�
 
 Reihe **Scripting & Automatisierung** mit vier Bänden: Bash für Admins, PowerShell für Admins, Python für IT-Praktiker, Git und Versionsverwaltung.
 
-Reihe **IT-BERUFE** mit sieben Büchern für die Ausbildung zum Fachinformatiker (AP1-Prüfungstraining, IT-Hardware, Kundenkommunikation, Programmierlogik, Projektmanagement, Kaufmännische Grundlagen, Wirtschafts- und Sozialkunde). Sie steht an erster Stelle und ist nicht als neu markiert.
+Reihe **IT-BERUFE** mit acht Büchern für die Ausbildung zum Fachinformatiker (AP1-Prüfungstraining, IT-Hardware, Kundenkommunikation, Programmierlogik, Projektmanagement, Kaufmännische Grundlagen, Wirtschafts- und Sozialkunde, SQL). Sie steht an erster Stelle und ist nicht als neu markiert.
 
 Reihe **Windows Server Administration** mit 14 Bänden, von der Installation über Active Directory, Netzwerkdienste, Zertifikate und Virtualisierung bis zu Monitoring und Backup. Dazu kommen die PowerShell-Begleitbücher 1 bis 3 zu den Bänden 1 bis 3.

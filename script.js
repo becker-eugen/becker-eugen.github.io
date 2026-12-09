@@ -44,6 +44,9 @@ const books = [
   { id: "itb-7", title: "Wirtschafts- und Sozialkunde", category: "it-berufe", band: "Lehrbuch", pages: 370, kb: 1041,
     desc: "Wirtschaft, Recht, Arbeitswelt und gesellschaftliche Zusammenhänge von Grund auf verstehen.",
     file: "books/IT_Berufe/Wirtschafts_und_Sozialkunde.pdf", cover: "covers/it-berufe-wiso.jpg" },
+  { id: "itb-8", title: "SQL: Das vollständige Lehr- und Praxisbuch", category: "it-berufe", band: "Lehrbuch", pages: 934, kb: 3819,
+    desc: "Von der ersten Abfrage bis zum Betrieb: 40 Kapitel mit MariaDB 10.11 als Referenz, Dialektvergleichen zu PostgreSQL, SQLite, MySQL und SQL Server, Übungsaufgaben mit Musterlösungen und einem Praxisprojekt in 18 Schritten.",
+    file: "books/IT_Berufe/SQL_Lehr_und_Praxisbuch.pdf", cover: "covers/it-berufe-sql.jpg" },
 
   // KI Praxis
   { id: "ki-p1", title: "KI im produktiven Alltag", category: "ki-praxis", band: "Band 1", pages: 50, kb: 87,
