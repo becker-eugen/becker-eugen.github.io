@@ -44,9 +44,12 @@ const books = [
   { id: "itb-7", title: "Wirtschafts- und Sozialkunde", category: "it-berufe", band: "Lehrbuch", pages: 370, kb: 1041,
     desc: "Wirtschaft, Recht, Arbeitswelt und gesellschaftliche Zusammenhänge von Grund auf verstehen.",
     file: "books/IT_Berufe/Wirtschafts_und_Sozialkunde.pdf", cover: "covers/it-berufe-wiso.jpg" },
-  { id: "itb-8", title: "SQL: Das vollständige Lehr- und Praxisbuch", category: "it-berufe", band: "Lehrbuch", pages: 934, kb: 3819,
+  { id: "itb-8", title: "SQL: Das vollständige Lehr- und Praxisbuch", category: "it-berufe", band: "Lehrbuch", pages: 926, kb: 2749,
     desc: "Von der ersten Abfrage bis zum Betrieb: 40 Kapitel mit MariaDB 10.11 als Referenz, Dialektvergleichen zu PostgreSQL, SQLite, MySQL und SQL Server, Übungsaufgaben mit Musterlösungen und einem Praxisprojekt in 18 Schritten.",
     file: "books/IT_Berufe/SQL_Lehr_und_Praxisbuch.pdf", cover: "covers/it-berufe-sql.jpg" },
+  { id: "itb-9", title: "SQL: Befehle und Referenz", category: "it-berufe", band: "Begleitbuch", pages: 206, kb: 951,
+    desc: "Begleitbuch zum SQL-Lehrbuch: 168 Befehle mit Syntax, Parametern, ausgeführtem Beispiel, Hinweisen und Dialektangaben für MySQL, PostgreSQL, SQL Server und SQLite, dazu Übersichten, Glossar und Prüfübersicht.",
+    file: "books/IT_Berufe/SQL_Befehle_und_Referenz.pdf", cover: "covers/it-berufe-sql-referenz.jpg" },
 
   // KI Praxis
   { id: "ki-p1", title: "KI im produktiven Alltag", category: "ki-praxis", band: "Band 1", pages: 50, kb: 87,
