@@ -292,6 +292,7 @@ const books = [
     file: "books/Windows_Server_Administration/PowerShell_Begleitbuch_1.pdf", cover: "covers/wsa-begleit1.jpg" },
   { id: "wsa-b2", title: "PowerShell-Begleitbuch 2: Active Directory Domain Services", category: "windows-server", band: "Begleitbuch 2", pages: 57, kb: 236, desc: "Befehlsreferenz zu Band 2: AD-Modul, Heraufstufung, Benutzer, Gruppen, Kennwortrichtlinien, Replikation und Betrieb mit Wirkung und Risiko je Befehl.", file: "books/Windows_Server_Administration/PowerShell_Begleitbuch_2.pdf", cover: "covers/wsa-begleit2.jpg" },
   { id: "wsa-b3", title: "PowerShell-Begleitbuch 3: DNS, DHCP und Netzwerkdienste", category: "windows-server", band: "Begleitbuch 3", pages: 57, kb: 232, desc: "Befehlsreferenz zu Band 3: Netzwerkdiagnose, DNS-Server, Zonen und Einträge, DHCP-Bereiche, Failover und Sicherung mit Wirkung und Risiko je Befehl.", file: "books/Windows_Server_Administration/PowerShell_Begleitbuch_3.pdf", cover: "covers/wsa-begleit3.jpg" },
+  { id: "wsa-b4", title: "PowerShell-Begleitbuch 4: Gruppenrichtlinien und Clientverwaltung", category: "windows-server", band: "Begleitbuch 4", pages: 98, kb: 340, desc: "Befehlsreferenz zu Band 4: GPOs anlegen und verknüpfen, Filter und Delegation, Sicherung und Import, Berichte, gpresult, Fehlersuche, Clientaufnahme sowie Härtung mit Wirkung und Risiko je Befehl.", file: "books/Windows_Server_Administration/PowerShell_Begleitbuch_4.pdf", cover: "covers/wsa-begleit4.jpg" },
 ];
 
 /* ---------- Hilfsfunktionen ---------- */
