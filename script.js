@@ -4,9 +4,6 @@
    Die Zahlen auf der Seite (Titel, Reihen) rechnen sich selbst.
    ========================================================= */
 
-// PayPal-Spendenlink
-const PAYPAL_DONATE_URL = "https://paypal.me/eugen107";
-
 const SERIES = [
   { id: "it-berufe",        label: "IT-BERUFE",        text: "Lehr- und Prüfungsbücher für die Ausbildung zum Fachinformatiker" },
   { id: "ki-praxis",        label: "KI Praxis",        text: "Vom Arbeitsalltag bis zu eigenen KI-Agenten" },
@@ -333,8 +330,6 @@ let currentView = "grid";
 let visibleBooks = books.slice();
 let modalIndex = -1;
 
-/* ---------- Spendenlinks ---------- */
-$$("[data-donate]").forEach(a => (a.href = PAYPAL_DONATE_URL));
 $("#year").textContent = new Date().getFullYear();
 
 /* ---------- Terminal im Hero ---------- */
