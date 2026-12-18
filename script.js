@@ -15,16 +15,10 @@ const SERIES = [
   { id: "windows-server",   label: "Windows Server Administration", text: "Active Directory, Netzwerkdienste, Zertifikate und Virtualisierung für Windows Server 2022 und 2025" },
   { id: "server-cloud",    label: "Server & Cloud",    text: "Docker, Kubernetes, Webserver und Cloud-Infrastrukturen" },
   { id: "scripting",       label: "Scripting & Automatisierung", text: "Bash, PowerShell, Python und Git für den IT-Betrieb" },
-  { id: "projekte",         label: "Projekte",         text: "Dokumentierte IT-Projekte zum Nachbauen und Weiterentwickeln" }
 ];
 
 // pages = Seitenzahl, kb = Dateigröße, isNew = Kennzeichnung "Neu"
 const books = [
-  // Projekte
-  { id: "proj-cyberlab", title: "CYBERLAB – Projektbuch & technisches Handbuch", category: "projekte", band: "Projektbuch · Version 1.1", pages: 36, kb: 222,
-    desc: "Aufbau eines vollständig isolierten Cybersecurity-Testlabors mit drei Linux-Systemen und einem unmanaged Switch. Mit Projektauftrag, Architektur, sechs Arbeitspaketen, Sicherheitsregeln und 16 Praxishandbüchern als Referenz.",
-    file: "books/Projekte/CYBERLAB.pdf", cover: "covers/projekte-cyberlab.jpg", isNew: true },
-
   // IT-BERUFE
   { id: "itb-1", title: "AP1-Prüfungstraining", category: "it-berufe", band: "Prüfungstraining", pages: 371, kb: 842,
     desc: "Einrichten eines IT-gestützten Arbeitsplatzes: Praxiswissen, Handlungssituationen, 120 Übungsaufgaben und acht Übungsprüfungen mit Musterlösungen für Fachinformatiker für Systemintegration.",
