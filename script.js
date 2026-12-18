@@ -23,7 +23,7 @@ const books = [
   // Projekte
   { id: "proj-cyberlab", title: "CYBERLAB – Projektbuch & technisches Handbuch", category: "projekte", band: "Projektbuch · Version 1.1", pages: 36, kb: 222,
     desc: "Aufbau eines vollständig isolierten Cybersecurity-Testlabors mit drei Linux-Systemen und einem unmanaged Switch. Mit Projektauftrag, Architektur, sechs Arbeitspaketen, Sicherheitsregeln und 16 Praxishandbüchern als Referenz.",
-    file: "books/Projekte/CYBERLAB_Projektbuch.pdf", cover: "covers/projekte-cyberlab.jpg", isNew: true },
+    file: "books/Projekte/CYBERLAB.pdf", cover: "covers/projekte-cyberlab.jpg", isNew: true },
 
   // IT-BERUFE
   { id: "itb-1", title: "AP1-Prüfungstraining", category: "it-berufe", band: "Prüfungstraining", pages: 371, kb: 842,
