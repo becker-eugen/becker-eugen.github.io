@@ -341,7 +341,7 @@ function runTerminal() {
     { cmd: "ls buecher/*.pdf | wc -l" },
     { out: `<span class="o">${books.length}</span>` },
     { cmd: "grep preis lizenz.txt" },
-    { out: `<span class="o">preis: 0 €, Spenden willkommen</span>` }
+    { out: `<span class="o">preis: 0 €, frei zugänglich</span>` }
   ];
   const prompt = `<span class="p">$</span> `;
 
