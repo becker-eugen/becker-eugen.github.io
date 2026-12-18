@@ -94,10 +94,6 @@ const books = [
     cover: "covers/ki-p-KI_PRAXIS_Band10_Eigene_KI-Agenten_mit_MCP.jpg" },
 
   // KI Verstehen
-  { id: "ki-v1", title: "Der Einfluss von KI auf den Menschen", category: "ki-verstehen", band: "Forschungsarbeit", pages: 50, kb: 115,
-    desc: "Wie künstliche Intelligenz auf Gesellschaft und den einzelnen Menschen wirkt, wissenschaftlich betrachtet.",
-    file: "books/KI_Verstehen/Forschungsarbeit_Der_Einfluss_von_KI_auf_den_Menschen_Taschenbuch.pdf",
-    cover: "covers/ki-v-Forschungsarbeit_Der_Einfluss_von_KI_auf_den_Menschen_Taschenbuch.jpg" },
   { id: "ki-v2", title: "Prompting Handbuch", category: "ki-verstehen", band: "Handbuch", pages: 83, kb: 403,
     desc: "Gute Prompts schreiben, von den Grundlagen bis zu fortgeschrittenen Techniken.",
     file: "books/KI_Verstehen/Prompting_Handbuch.pdf",
